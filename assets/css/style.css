@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mulish:wght@200;300;400;500;600;700;800;900;1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-family: 'Mulish', sans-serif;
+}
+
+:root {
+    --blue: #2E3494;
+    --red: #D61F26;
+    --white: #fff;
+    --black: #202020;
+    --blue1: #2e3493;
+}
+
+
+
+
+
+/* navbar styling */
+.navbar {
+    background-color: var(--white) !important;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.navbar .navbar-brand img {
+    height: 45px;
+    width: 100%;
+}
+
+.navbar ul li a {
+    color: var(--blue) !important;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 10px 15px;
+    transition: all 0.3s ease;
+}
+
+.navbar ul button {
+    background-color: var(--blue1) !important;
+    margin: 0 23px;
+    border-radius: 26px;
+}
+
+/* slider  */
+.slider-section .carousel-inner .carousel-item {
+    height: 500px;
+    background: no-repeat center center scroll;
+    background-size: cover;
+}
+
+.service-icons .icon-box {
+    margin-top: 25px;
+    margin-bottom: 25px;
+
+}
+
+.service-icons .service-icons-heading {
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+
+.service-icons .service-icons-heading h4 {
+    color: var(--blue1);
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.service-icons .icon-box a i {
+    font-size: 50px;
+    color: var(--black);
+}
+
+.service-about {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.service-about h4 {
+    color: var(--blue);
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 35px;
+
+}
+
+.service-about .service-abouts p {
+    font-size: 18px;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 400;
+}
+
+.service-about .service-about-images img {
+    max-width: 467px;
+    border-radius: 10px;
+    max-height: 272px;
+}
+
+.service-cards {
+    margin-top: 35px;
+    margin-bottom: 35px;
+    text-align: center;
+
+}
+
+.service-cards h4 {
+    color: var(--blue1);
+    font-size: 45px;
+    font-weight: 600;
+    margin-bottom: 35px;
+}
+
+.service-cards .card {
+    max-width: 500px;
+}
+
+/* footer section  */
+.service-footer-section .service-footer {
+    background-color: var(--blue1);
+    padding: 50px 0;
+    color: var(--white);
+    text-align: center;
+}
